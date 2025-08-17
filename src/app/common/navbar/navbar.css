@@ -1,0 +1,31 @@
+.navbar
+{
+    background-color:#B76E79 ;
+   
+}
+div{
+    cursor: pointer;
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-style:italic;
+    
+}
+.nav-item {
+    font-family: 'Playfair Display', serif; 
+    font-size: 18px; 
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #050505; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+    color: #333231; 
+    transform: scale(1.1); 
+}
+
+
+  

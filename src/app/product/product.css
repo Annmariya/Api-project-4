@@ -1,0 +1,81 @@
+.container{
+    display: flex;
+    margin: 30px;
+
+} 
+h1 {
+    text-align: center;
+  background-color:darkgreen;
+ 
+    background-clip: text; 
+    color: transparent; 
+    margin: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    
+}
+
+div{
+    text-align: center;
+}
+
+
+:host {
+  display: block;
+  background: linear-gradient(to bottom right, #ffffff, #fff8e7);
+  min-height: 100vh;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.page-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #3d2f2f;
+  margin-bottom: 8px;
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #7a6b5e;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+app-card {
+  display: block;
+  background-color:#6E3B44;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+
+
+
+
+
+
+
+
+
